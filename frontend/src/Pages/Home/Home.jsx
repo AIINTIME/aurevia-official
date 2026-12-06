@@ -13,7 +13,7 @@ import {
   Lightbulb,
   Settings,
   FolderCheck,
-  Star,
+  Globe,
   Handshake,
   Eye,
   Send,
@@ -107,9 +107,9 @@ const processSteps = [
 ];
 
 const whyStats = [
-  { Icon: Users, variant: 'sky', to: 100, suffix: '+', label: 'Global Clients' },
-  { Icon: FolderCheck, variant: 'sky', to: 250, suffix: '+', label: 'Projects Delivered' },
-  { Icon: Star, variant: 'orange', to: 98, suffix: '%', label: 'Client Satisfaction' },
+  { Icon: Users, variant: 'sky', to: 30, suffix: '+', label: 'Global Clients' },
+  { Icon: FolderCheck, variant: 'sky', to: 50, suffix: '+', label: 'Projects Delivered' },
+  { Icon: Globe, variant: 'orange', to: 3, suffix: '+', label: 'Countries' },
 ];
 
 const principles = [

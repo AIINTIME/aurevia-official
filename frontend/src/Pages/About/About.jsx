@@ -4,7 +4,6 @@ import {
   ArrowUp,
   Globe,
   Users,
-  BadgeCheck,
   Target,
   Rocket,
   MapPin,
@@ -14,7 +13,6 @@ import {
   ChartColumn,
   Layers,
   Bot,
-  Cpu,
   Building2,
   Factory,
   FolderCheck,
@@ -27,9 +25,9 @@ import { useScrollReveal, useParallax } from '../../components/useReveal';
 import { socialLinks } from '../../data/socialLinks';
 
 const heroStats = [
+  { Icon: Users, to: 30, suffix: '+', title: 'Global Clients', sub: 'Trusted Partnerships' },
+  { Icon: FolderCheck, to: 50, suffix: '+', title: 'Projects Delivered', sub: 'Across Industries' },
   { Icon: Globe, to: 3, suffix: '+', title: 'Countries', sub: 'Global Presence' },
-  { Icon: Users, to: 200, suffix: '+', title: 'Consultants', sub: 'Expert Team' },
-  { Icon: BadgeCheck, to: 95, suffix: '%', title: 'Success Rate', sub: 'Client Satisfaction' },
 ];
 
 const pillars = [
@@ -70,7 +68,7 @@ const timeline = [
 
 const reachStats = [
   { Icon: FolderCheck, to: 50, suffix: '+', label: 'Projects Completed' },
-  { Icon: Cpu, to: 20, suffix: '+', label: 'Countries Served' },
+  { Icon: Users, to: 30, suffix: '+', label: 'Global Clients' },
   { Icon: Building2, to: 3, suffix: '', label: 'Regional Offices' },
   { Icon: Factory, to: 8, suffix: '+', label: 'Client Industries' },
 ];
