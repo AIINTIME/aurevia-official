@@ -5,8 +5,6 @@ import {
   CloudUpload,
   Database,
   ArrowRight,
-  ChevronLeft,
-  ChevronRight,
   ShieldCheck,
   Users,
   Heart,
@@ -16,7 +14,8 @@ import {
   Settings,
   FolderCheck,
   Star,
-  Quote,
+  Handshake,
+  Eye,
   Send,
 } from 'lucide-react';
 import './Home.css';
@@ -113,24 +112,24 @@ const whyStats = [
   { Icon: Star, variant: 'orange', to: 98, suffix: '%', label: 'Client Satisfaction' },
 ];
 
-const testimonials = [
+const principles = [
   {
-    name: 'Priya Sharma',
-    role: 'CTO, FinEdge',
-    initials: 'PS',
-    text: 'Aurevia has been a trusted technology partner for us. Their team understands our business and consistently delivers high-quality solutions.',
+    Icon: Handshake,
+    variant: 'sky',
+    title: 'Partnership First',
+    text: 'We work as an extension of your team, with shared goals and clear ownership on both sides.',
   },
   {
-    name: 'Rohan Mehta',
-    role: 'Head of IT, NexaCorp',
-    initials: 'RM',
-    text: 'The team brings deep expertise and a collaborative approach. They helped us accelerate our digital transformation journey.',
+    Icon: Eye,
+    variant: 'green',
+    title: 'Transparent Delivery',
+    text: 'Clear scope, regular updates and honest reporting at every stage of the engagement.',
   },
   {
-    name: 'Ananya Rao',
-    role: 'Director, SkyTech',
-    initials: 'AR',
-    text: 'Professional, innovative, and reliable. Their solutions have significantly improved our operational efficiency.',
+    Icon: ShieldCheck,
+    variant: 'purple',
+    title: 'Security by Design',
+    text: 'Your data and systems are protected through careful access control and disciplined practices.',
   },
 ];
 
@@ -145,7 +144,6 @@ const Home = () => {
     const saved = localStorage.getItem('aurevia_theme');
     return saved === 'dark';
   });
-  const [testimonialStart, setTestimonialStart] = useState(0);
   const [email, setEmail] = useState('');
 
   const rootRef = useRef(null);
@@ -254,8 +252,8 @@ const Home = () => {
 
               {/* Description */}
               <p className="hero-description">
-                We design private, governed, enterprise-grade AI systems.<br />
-                Our software powers real-time, AI-driven decisions across<br />
+                We design private, governed, enterprise-grade AI systems.{' '}<br />
+                Our software powers real-time, AI-driven decisions across{' '}<br />
                 data infrastructure, business intelligence, and enterprise systems.
               </p>
 
@@ -504,57 +502,25 @@ const Home = () => {
         </div>
       </section>
 
-      {/* ── Testimonials ── */}
-      <section className="testimonials-section" id="testimonials" aria-labelledby="testimonials-heading">
+      {/* ── Principles ── */}
+      <section className="principles-section" id="principles" aria-labelledby="principles-heading">
         <div className="section-container">
-          <div className="testimonials-header">
-            <span className="section-eyebrow section-eyebrow-hidden">TESTIMONIALS</span>
-            <h2 id="testimonials-heading" className="section-title section-title-md" data-reveal="words">
-              <Words text="Trusted by" /><span className="text-accent"><Words text="forward-thinking" start={2} /></span><Words text="organizations" start={3} />
+          <div className="principles-header">
+            <h2 id="principles-heading" className="section-title section-title-md" data-reveal="words">
+              <Words text="Built on trust," /><span className="text-accent"><Words text="delivered with care" start={3} /></span>
             </h2>
-            <div className="carousel-controls" data-reveal="left" style={{ '--d': '300ms' }}>
-              <button
-                type="button"
-                className="carousel-btn"
-                aria-label="Previous testimonial"
-                disabled={testimonialStart === 0}
-                onClick={() => setTestimonialStart((n) => Math.max(0, n - 1))}
-              >
-                <ChevronLeft size={16} />
-              </button>
-              <button
-                type="button"
-                className="carousel-btn carousel-btn-active"
-                aria-label="Next testimonial"
-                onClick={() => setTestimonialStart((n) => (n + 1) % testimonials.length)}
-              >
-                <ChevronRight size={16} />
-              </button>
-            </div>
           </div>
 
-          <div className="testimonials-grid">
-            {testimonials.map((_, i) => {
-              const t = testimonials[(testimonialStart + i) % testimonials.length];
-              return (
-                <figure key={t.name} className="testimonial-card" data-reveal="up" style={{ '--d': `${i * 130}ms` }}>
-                  <Quote size={26} className="testimonial-quote" aria-hidden="true" />
-                  <blockquote>{t.text}</blockquote>
-                  <figcaption>
-                    <span className="testimonial-avatar" aria-hidden="true">{t.initials}</span>
-                    <span className="testimonial-person">
-                      <strong>{t.name}</strong>
-                      <span>{t.role}</span>
-                    </span>
-                    <span className="testimonial-stars" aria-label="5 out of 5 stars">
-                      {[0, 1, 2, 3, 4].map((s) => (
-                        <Star key={s} size={13} fill="currentColor" strokeWidth={0} />
-                      ))}
-                    </span>
-                  </figcaption>
-                </figure>
-              );
-            })}
+          <div className="principles-grid">
+            {principles.map(({ Icon, variant, title, text }, i) => (
+              <div key={title} className="principle-card" data-reveal="up" style={{ '--d': `${i * 130}ms` }}>
+                <span className={`icon-badge icon-badge-sm tone-${variant}`}>
+                  <Icon size={20} strokeWidth={1.7} />
+                </span>
+                <h3>{title}</h3>
+                <p>{text}</p>
+              </div>
+            ))}
           </div>
         </div>
       </section>

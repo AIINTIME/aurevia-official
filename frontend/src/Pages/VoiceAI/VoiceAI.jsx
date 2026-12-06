@@ -111,7 +111,6 @@ const testimonials = [
 
 const footerCols = [
   { title: 'Product', links: ['Features', 'Use Cases', 'Pricing', 'Integrations'] },
-  { title: 'Resources', links: ['Blog', 'Docs', 'Case Studies', 'Support'] },
   { title: 'Company', links: ['About Us', 'Careers', 'Contact Us', 'Partners'] },
 ];
 
@@ -155,8 +154,8 @@ const VoiceAI = () => {
               inbound and outbound conversations, in any language, with a built-in second brain.
             </p>
             <div className="ab-hero-actions" data-reveal="up" style={{ '--d': '380ms' }}>
-              <a href="#/contact" className="ab-btn-primary"><span>Book a Demo</span><ArrowRight size={14} /></a>
-              <a href="#/contact" className="ab-btn-light">Start Free Trial</a>
+              <a href="https://hiandhello.ai/contact-sales" target="_blank" rel="noopener noreferrer" className="ab-btn-primary"><span>Book a Demo</span><ArrowRight size={14} /></a>
+              <a href="https://hiandhello.ai/" target="_blank" rel="noopener noreferrer" className="ab-btn-light">Start Free Trial</a>
             </div>
             <ul className="vc-checks" data-reveal="up" style={{ '--d': '480ms' }}>
               {['No credit card required', 'Quick setup', 'Enterprise ready'].map((t) => (
@@ -375,8 +374,8 @@ const VoiceAI = () => {
             <h2 className="ab-title">Start with <span className="ab-accent">Aurevia Voice AI</span> Today</h2>
             <p className="ab-sub">Automate calls, improve efficiency, and use AI to improve customer experience and drive growth.</p>
             <div className="vc-cta-actions">
-              <a href="#/contact" className="ab-btn-primary"><span>Book a Demo</span><ArrowRight size={14} /></a>
-              <a href="#/contact" className="ab-btn-light">Start Free Trial</a>
+              <a href="https://hiandhello.ai/contact-sales" target="_blank" rel="noopener noreferrer" className="ab-btn-primary"><span>Book a Demo</span><ArrowRight size={14} /></a>
+              <a href="https://hiandhello.ai/" target="_blank" rel="noopener noreferrer" className="ab-btn-light">Start Free Trial</a>
             </div>
             <ul className="vc-checks vc-checks-center">
               {['No credit card required', '14-day free trial', 'Setup in minutes'].map((t) => (

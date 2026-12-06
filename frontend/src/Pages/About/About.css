@@ -311,3 +311,11 @@
   .ab-footer-grid { grid-template-columns: 1fr; }
   .ab-footer-bottom { flex-direction: column; gap: 10px; align-items: flex-start; }
 }
+
+/* ---------- Phone refinements ---------- */
+@media (max-width: 640px) {
+  .ab-container { padding: 0 20px; }
+  .ab-hero-actions { flex-wrap: wrap; gap: 10px; }
+  .ab-hero-actions .ab-btn-primary, .ab-hero-actions .ab-btn-light { flex: 1 1 auto; white-space: nowrap; justify-content: center; min-height: 48px; }
+  .ab-cta .ab-btn-white, .ab-cta .ab-btn-light { min-height: 48px; }
+}

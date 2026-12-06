@@ -90,6 +90,8 @@ const RotatingGlobe = ({ isDark = false, className = '' }) => {
     };
 
     const draw = (now) => {
+      // Hidden canvases (display: none on phones) measure 0px; skip drawing instead of throwing
+      if (size < 8) return;
       const px = size * dpr;
       const R = px / 2 - 4 * dpr;
       const cx = px / 2;

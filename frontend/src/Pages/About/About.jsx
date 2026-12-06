@@ -60,7 +60,7 @@ const shiftCards = [
 ];
 
 const timeline = [
-  { year: '2015', title: 'Company Founded', text: 'Started with a vision to empower businesses with intelligent solutions.' },
+  { year: '2013', title: 'Group Company Founded', text: 'Started with a vision to empower businesses with intelligent solutions.' },
   { year: '2017', title: 'Global Expansion', text: 'Expanded our operations across the Middle East, Europe and Asia.' },
   { year: '2019', title: 'AI Integration', text: 'Introduced AI-driven solutions to help clients scale faster.' },
   { year: '2021', title: '200+ Consultants', text: 'Built a strong global team of 200+ experts across multiple domains.' },
